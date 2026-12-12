@@ -4,9 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#15183A">
-<meta name="description" content="Ça va pas, pour toi ou pour quelqu'un. Quoi faire maintenant, quoi écrire, qui appeler à Nice.">
+<meta name="description" content="Ava, l'appli gratuite du dispositif SIGNAUX. Pour toi ou pour un proche : quoi dire, quoi faire et qui contacter.">
 <meta name="robots" content="noindex">
-<title>SIGNAUX — Pour toi, pour quelqu'un, pour un parent</title>
+<title>Ava, l'appli du dispositif SIGNAUX — Pour toi, pour quelqu'un, pour un parent</title>
+<meta property="og:title" content="Ava, l'appli du dispositif SIGNAUX">
+<meta property="og:description" content="Pour toi ou pour un proche : quoi dire, quoi faire, qui contacter. Gratuit, sans compte.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Nunito:wght@500;700;800&display=swap">
 <style>html{color-scheme:dark;background:#15183A}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
@@ -286,7 +288,11 @@
   /* v18.0 — nom, slogan, phrase */
   .slogan{font-family:var(--display);font-weight:800;font-size:25px;line-height:1.12;color:var(--abricot);margin:2px 0 6px}
   .slogan-exp{margin:0 0 16px;font-size:15.5px;line-height:1.42;font-weight:600;color:var(--papier)}
-  .marque.grand{font-size:17px;letter-spacing:.14em;color:#fff;margin-bottom:6px}
+  .marque.grand{font-size:24px;letter-spacing:.08em;color:#fff;margin-bottom:4px;align-items:baseline;flex-wrap:wrap;gap:10px}
+  .marque.grand .sous{font-size:12.5px;letter-spacing:.06em;text-transform:none;color:var(--papier-2);font-weight:700}
+  .pourquoi summary{color:var(--abricot)}
+  .pourquoi p{font-size:15px;line-height:1.5;color:var(--papier)}
+  .pourquoi .sig{font-weight:800;color:var(--papier-2)}
   .src{margin:26px 0 0;padding-top:12px;border-top:1px solid var(--trait);font-size:13px;line-height:1.45;color:var(--papier-2)}
   /* v18.0 — exercices de respiration */
   .souffle{margin:22px 0;padding:18px 16px;border-radius:var(--r);background:var(--nuit-2);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);display:grid;gap:12px;justify-items:center;text-align:center}
@@ -346,9 +352,9 @@
 
 <!-- ACCUEIL -->
 <section class="screen on" id="accueil">
-  <div class="marque grand"><i></i>Signaux</div>
+  <div class="marque grand"><i></i>Ava <span class="sous">L'appli gratuite du dispositif SIGNAUX</span></div>
   <p class="slogan">Ça commence par toi.</p>
-  <p class="slogan-exp">Un doute, une question, une situation qui t'inquiète ? Pour toi ou pour un pote, trouve des repères, des outils et des contacts.</p>
+  <p class="slogan-exp">Pour toi ou pour un proche, trouve quoi dire, quoi faire et qui contacter. Sans compte. Les fiches sont accessibles à toute heure ; personne ne répond en direct dans l'appli.</p>
   <div class="portes-titre">Trois portes — choisis la tienne</div>
   <div class="portes" role="group" aria-label="Pour qui ?">
     <button class="porte" data-go="moi"><span class="pe">🫶</span>C'est pour moi</button>
@@ -365,6 +371,7 @@
   </form>
   <ul class="tuiles petites orienter">
     <li style="--c:var(--abricot)"><button class="tuile" data-go="quoi"><span class="emo" aria-hidden="true">🧭</span><span class="t"><b>Je ne sais pas quoi faire</b><span>Pour toi ou pour un pote, tu peux commencer ici.</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--ciel)"><button class="tuile" data-go="parler"><span class="emo" aria-hidden="true">🤝</span><span class="t"><b>Je veux parler à quelqu'un</b><span>Écrire, appeler ou rencontrer un service qui répond</span></span><span class="chev" aria-hidden="true">›</span></button></li>
   </ul>
   <h2 class="ou">Ou choisis une situation</h2>
   <ul class="tuiles">
@@ -388,15 +395,21 @@
     <ul class="tuiles petites">
       <li style="--c:var(--abricot)"><button class="tuile" data-go="moi"><span class="emo" aria-hidden="true">🫶</span><span class="t"><b>C'est moi qui vais mal</b><span>Ouvrir la porte « C'est pour moi » : mal-être, harcèlement, relations, famille, substances, santé mentale</span></span><span class="chev" aria-hidden="true">›</span></button></li>
     </ul>
-    <p class="perso-note">Version 18.2 (prévisualisation) · prototype en cours de validation. Tests avec des jeunes et des parents prévus pour le pilote 2027.</p>
+    <p class="perso-note">Version 18.2 (prévisualisation) · Ava est un prototype en cours de validation. Tests avec des jeunes et des parents prévus pour le pilote 2027.</p>
+    <details class="mentions pourquoi">
+    <summary>Pourquoi Ava ? 💛</summary>
+    <p>« Je cherchais un prénom qu'on pourrait dire tout naturellement à un ami. Un prénom qui rassure et qui, pour moi, évoque la vie. J'ai pensé à Noah, à Zoé… et j'ai eu un coup de cœur pour Ava. »</p>
+    <p>« Tout de suite, ces trois lettres m'ont évoqué trois mots. Une angoisse. Une voix. Une aide. Puis j'ai trouvé les mots qui racontent ce que j'aimerais te transmettre avec Ava : Apprendre à Voir et à Agir. Repérer ce qui t'inquiète, trouver les mots pour en parler et savoir vers qui te tourner. »</p>
+    <p class="sig">Cilli Flamand, psychologue clinicienne et créatrice de SIGNAUX.</p>
+  </details>
   </div>
 </section>
 
 <!-- ACCUEIL « C'EST POUR MOI » -->
 <section class="screen" id="moi">
-  <div class="marque grand"><i></i>Signaux</div>
+  <div class="marque grand"><i></i>Ava <span class="sous">L'appli gratuite du dispositif SIGNAUX</span></div>
   <p class="slogan">Ça commence par toi.</p>
-  <p class="slogan-exp">Un doute, une question, une situation qui t'inquiète ? Pour toi ou pour un pote, trouve des repères, des outils et des contacts.</p>
+  <p class="slogan-exp">Pour toi ou pour un proche, trouve quoi dire, quoi faire et qui contacter. Sans compte. Les fiches sont accessibles à toute heure ; personne ne répond en direct dans l'appli.</p>
   <div class="portes-titre">Trois portes — choisis la tienne</div>
   <div class="portes" role="group" aria-label="Pour qui ?">
     <button class="porte on" aria-current="page"><span class="pe">🫶</span>C'est pour moi</button>
@@ -413,6 +426,7 @@
   </form>
   <ul class="tuiles petites orienter">
     <li style="--c:var(--abricot)"><button class="tuile" data-go="quoi"><span class="emo" aria-hidden="true">🧭</span><span class="t"><b>Je ne sais pas quoi faire</b><span>Pour toi ou pour un pote, tu peux commencer ici.</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--ciel)"><button class="tuile" data-go="parler"><span class="emo" aria-hidden="true">🤝</span><span class="t"><b>Je veux parler à quelqu'un</b><span>Écrire, appeler ou rencontrer un service qui répond</span></span><span class="chev" aria-hidden="true">›</span></button></li>
   </ul>
   <h2 class="ou">Ou choisis une situation</h2>
   <ul class="tuiles">
@@ -433,14 +447,20 @@
     <li style="--c:var(--lilas)"><button class="tuile" data-go="sm"><span class="emo" aria-hidden="true">🧠</span><span class="t"><b>Santé mentale</b><span>Je me pose des questions.</span></span><span class="chev" aria-hidden="true">›</span></button></li>
     <li style="--c:var(--emeraude)"><button class="tuile" data-go="outils"><span class="emo" aria-hidden="true">🧰</span><span class="t"><b>Ressources &amp; exercices</b><span>Des outils pour souffler, à ton rythme.</span></span><span class="chev" aria-hidden="true">›</span></button></li>
   </ul>
-  <p class="perso-note">Version 18.2 (prévisualisation) · prototype en cours de validation. Cette page ne demande ni compte ni données.</p>
+  <p class="perso-note">Version 18.2 (prévisualisation) · Ava est un prototype en cours de validation. Cette page ne demande ni compte ni données.</p>
+  <details class="mentions pourquoi">
+    <summary>Pourquoi Ava ? 💛</summary>
+    <p>« Je cherchais un prénom qu'on pourrait dire tout naturellement à un ami. Un prénom qui rassure et qui, pour moi, évoque la vie. J'ai pensé à Noah, à Zoé… et j'ai eu un coup de cœur pour Ava. »</p>
+    <p>« Tout de suite, ces trois lettres m'ont évoqué trois mots. Une angoisse. Une voix. Une aide. Puis j'ai trouvé les mots qui racontent ce que j'aimerais te transmettre avec Ava : Apprendre à Voir et à Agir. Repérer ce qui t'inquiète, trouver les mots pour en parler et savoir vers qui te tourner. »</p>
+    <p class="sig">Cilli Flamand, psychologue clinicienne et créatrice de SIGNAUX.</p>
+  </details>
 </section>
 
 <!-- ACCUEIL PARENTS -->
 <section class="screen" id="parents">
-  <div class="marque grand"><i></i>Signaux</div>
+  <div class="marque grand"><i></i>Ava <span class="sous">L'appli gratuite du dispositif SIGNAUX</span></div>
   <p class="slogan">Ça commence par toi.</p>
-  <p class="slogan-exp">Un doute, une question, une situation qui vous inquiète ? Pour votre enfant ou pour un proche, trouvez des repères, des outils et des contacts.</p>
+  <p class="slogan-exp">Pour votre enfant ou pour un proche, trouvez quoi dire, quoi faire et qui contacter. Sans compte. Les fiches sont accessibles à toute heure ; personne ne répond en direct dans l'appli.</p>
   <div class="portes-titre">Trois portes — choisissez la vôtre</div>
   <div class="portes" role="group" aria-label="Pour qui ?">
     <button class="porte" data-go="moi"><span class="pe">🫶</span>C'est pour moi</button>
@@ -455,6 +475,9 @@
     <button type="button" class="az-btn" aria-expanded="false">Parcourir les mots A–Z</button>
     <div class="az" hidden></div>
   </form>
+  <ul class="tuiles petites orienter">
+    <li style="--c:var(--ciel)"><button class="tuile" data-go="parler"><span class="emo" aria-hidden="true">🤝</span><span class="t"><b>Je veux parler à quelqu'un</b><span>Écrire, appeler ou rencontrer un service qui répond</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+  </ul>
   <h2 class="ou">Ou choisissez une situation</h2>
   <ul class="tuiles">
     <li class="grave" style="--c:var(--alerte)"><button class="tuile" data-go="p-mourir"><span class="emo" aria-hidden="true">🆘</span><span class="t"><b>Parle de mourir</b><span>Mon ado parle de mourir, d'en finir, ou a écrit quelque chose qui ressemble à un adieu</span></span><span class="chev" aria-hidden="true">›</span></button></li>
@@ -471,6 +494,12 @@
     <li style="--c:var(--abricot)"><button class="tuile" data-go="parent"><span class="emo" aria-hidden="true">📞</span><span class="t"><b>Qui appeler ?</b><span>Je ne sais pas qui contacter, dans quel délai, ni quoi faire si personne ne répond</span></span><span class="chev" aria-hidden="true">›</span></button></li>
   </ul>
   <p class="perso-note">Parcours parents et proches · en test pour le pilote 2027. Il ne remplace ni un médecin, ni le 15. Si votre enfant subit des violences à la maison ou ailleurs, le 119 vous écoute aussi, 24h/24.</p>
+  <details class="mentions pourquoi">
+    <summary>Pourquoi Ava ? 💛</summary>
+    <p>« Je cherchais un prénom qu'on pourrait dire tout naturellement à un ami. Un prénom qui rassure et qui, pour moi, évoque la vie. J'ai pensé à Noah, à Zoé… et j'ai eu un coup de cœur pour Ava. »</p>
+    <p>« Tout de suite, ces trois lettres m'ont évoqué trois mots. Une angoisse. Une voix. Une aide. Puis j'ai trouvé les mots qui racontent ce que j'aimerais te transmettre avec Ava : Apprendre à Voir et à Agir. Repérer ce qui t'inquiète, trouver les mots pour en parler et savoir vers qui te tourner. »</p>
+    <p class="sig">Cilli Flamand, psychologue clinicienne et créatrice de SIGNAUX.</p>
+  </details>
 </section>
 
 <!-- P-MOURIR -->
@@ -506,7 +535,7 @@
       <button class="bulle"><q>Je t'ai entendu·e. Je ne suis pas en colère. J'ai peur pour toi, et je reste là.</q></button>
       <button class="bulle"><q>On va appeler quelqu'un ensemble. Tu n'es pas obligé·e de parler, je le ferai.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
 
@@ -517,11 +546,11 @@
     <li>Promettre de garder le secret vis-à-vis des soignants. Et si l'autre parent est à l'origine du danger, ce n'est pas lui qu'il faut informer : tournez-vous vers un adulte sûr et vers les professionnels.</li>
   </ul>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Même si ça va mieux au matin, ça compte. Rendez-vous chez le médecin généraliste ou à la Maison des ados dans la journée. Prévenez l'école qu'il y a une fragilité, sans détails.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:3114"><span class="ic">📞</span><span><b>3114</b><small>Aussi pour vous : comment tenir les prochains jours</small></span></a>
   </div>
 
@@ -562,7 +591,7 @@
       <button class="bulle"><q>Je ne suis pas fâché·e. Je veux comprendre ce qui déborde, à ton rythme.</q></button>
       <button class="bulle"><q>On prend rendez-vous ensemble avec quelqu'un qui connaît ça. Tu choisis avec qui.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
 
@@ -573,11 +602,11 @@
     <li>En faire un secret de famille. Parlez-en à un professionnel, c'est son métier.</li>
   </ul>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Un rendez-vous dans la journée chez le médecin généraliste : il examine, et il oriente. Si votre ado est déjà suivi·e, un message court à son psy aujourd'hui.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 — votre ado peut y appeler seul·e, anonymement</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
   </div>
@@ -621,7 +650,7 @@
       <button class="bulle"><q>Je ne te juge pas, et je ne juge pas [prénom]. Je vois que tu es moins toi-même, et ça m'inquiète. Je suis là.</q></button>
       <button class="bulle"><q>Si un jour tu veux en parler à quelqu'un qui n'est pas moi, je t'aide à trouver. On choisit ensemble à qui.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <div class="urgence">
@@ -633,10 +662,10 @@
     <a class="appel" href="tel:116006"><span class="ic">📞</span><span><b>116 006</b><small>France Victimes — tous âges, tous publics, 9h-20h, 7j/7, gratuit. Pour vous, et pour votre enfant à partir de 18 ans</small></span></a>
   </div>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:3018"><span class="ic">📱</span><span><b>3018</b><small>Harcèlement, contrôle par le téléphone, photos qui circulent — 9h-23h, 7j/7</small></span></a>
     <a class="appel web" href="https://www.3018.fr" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat 3018</b><small>Par écrit, sur 3018.fr — 9h-23h, 7j/7</small></span></a>
   </div>
@@ -669,7 +698,7 @@
       <button class="bulle"><q>Pas besoin de répondre. Je suis là, et je ne te lâche pas.</q></button>
       <button class="bulle"><q>J'ai remarqué que tu n'allais pas bien. On en parle quand tu veux. Et si tu préfères quelqu'un d'autre que moi, on trouve.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">🚫</span>Ce qui ne marche pas</h3>
@@ -679,11 +708,11 @@
     <li>Attendre que ça passe tout seul. Si c'est brutal, ou s'il y a des signes de danger, n'attendez pas.</li>
   </ul>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Si ça s'installe, ou si c'est brutal, ne laissez pas passer : généraliste ou Maison des ados dès cette semaine. Et l'infirmière scolaire est une alliée qu'on oublie.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 — votre ado peut y appeler seul·e</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
   </div>
@@ -720,14 +749,14 @@
       <div class="aide">Messages à copier et à envoyer vous-même</div>
       <button class="bulle"><q>Je suis là. On respire calmement, et si ça ne passe pas j'appelle de l'aide.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Si ça revient chaque matin avant l'école, ce n'est pas un caprice, et ça se soigne bien. Généraliste, infirmière scolaire ou Maison des ados.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
   </div>
 
   <div class="toi">
@@ -755,13 +784,13 @@
       <div class="aide">Messages à copier et à envoyer vous-même</div>
       <button class="bulle"><q>Je ne sais pas si c'est grave, mais je préfère te demander : ça va, toi ? Vraiment ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
   <h3><span class="emo">📞</span>Pour y voir clair</h3>
   <div class="appels">
     <a class="appel" href="tel:3114"><span class="ic">📞</span><span><b>3114</b><small>Vous pouvez appeler pour votre ado, 24h/24 : ils vous aident à évaluer</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h ; reçoit aussi les parents</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h ; reçoit aussi les parents</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
   </div>
 </section>
 
@@ -789,7 +818,7 @@
       <button class="bulle"><q>J'ai pas envie d'en faire une histoire, mais ça va pas en ce moment. Vous avez cinq minutes ?</q></button>
       <button class="bulle"><q>Je sais pas par où commencer. Je peux venir vous voir demain ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">📞</span>Des personnes pour t'aider</h3>
@@ -797,8 +826,8 @@
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236, anonyme, gratuit, 9h-23h</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
     <a class="appel" href="tel:3114"><span class="ic">📞</span><span><b>3114</b><small>Si tu penses à mourir. 24h/24, gratuit, confidentiel</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
   </div>
 
   <div class="toi">
@@ -829,7 +858,7 @@
       <button class="bulle"><q>Je vous ai parlé aujourd'hui. Ce soir à la maison ce n'est pas calme. Je peux vous revoir demain matin ?</q></button>
       <button class="bulle"><q>Merci pour tout à l'heure. Je ne sais pas si ce soir va bien se passer. Qu'est-ce que je fais si ça dérape ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">📞</span>Cette nuit</h3>
@@ -847,7 +876,7 @@
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Sur filsantejeunes.com — 9h-22h</small></span></a>
   </div>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Retourne voir la personne à qui tu as parlé, et dis-lui ce qui s'est passé après. C'est ça qui fait que l'aide continue : pas une seule confidence, mais la suite.</p>
 
   <div class="toi">
@@ -878,14 +907,14 @@
       <button class="bulle"><q>Bonjour, c'est [prénom]. Depuis quelques jours ça va moins bien : je dors mal et j'ai des idées noires. Est-ce qu'on peut avancer le rendez-vous ?</q></button>
       <button class="bulle"><q>Je ne voulais pas vous déranger, mais je préfère vous le dire : ça descend. Qu'est-ce que je fais en attendant ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">📞</span>Si ton psy ne répond pas aujourd'hui</h3>
   <div class="appels">
     <a class="appel" href="tel:3114"><span class="ic">📞</span><span><b>3114</b><small>24h/24, gratuit : ils évaluent avec toi et t'orientent, même si tu es déjà suivi·e</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:15"><span class="ic">📞</span><span><b>15</b><small>Si tu es en danger, ou si tu n'arrives plus à manger ni à boire</small></span></a>
   </div>
 
@@ -917,15 +946,15 @@
       <button class="bulle"><q>Bonjour, je suis le parent de [prénom]. Son état s'est dégradé depuis [nombre] jours : [ce que vous voyez]. Pouvez-vous nous rappeler ou avancer un rendez-vous ?</q></button>
       <button class="bulle"><q>Si vous n'êtes pas disponible, vers qui pouvons-nous nous tourner aujourd'hui ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">📞</span>Qui appeler</h3>
   <div class="appels">
     <a class="appel" href="tel:3114"><span class="ic">📞</span><span><b>3114</b><small>Prévention du suicide, 24h/24, gratuit — pour les proches aussi</small></span></a>
     <a class="appel rouge" href="tel:15"><span class="ic">📞</span><span><b>15</b><small>Danger immédiat, ou impossible de manger ou de boire</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h ; reçoit aussi les parents</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h ; reçoit aussi les parents</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 — votre enfant peut y appeler seul·e, anonymement</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
   </div>
@@ -998,7 +1027,7 @@
       <button class="bulle"><q>Est-ce que tu penses à mourir ? Tu peux me le dire.</q></button>
       <button class="bulle"><q>Je ne vais pas te laisser seul·e avec ça. On appelle le 3114 ensemble, je reste en ligne.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
 
@@ -1009,11 +1038,11 @@
     <li>Rester seul·e avec ça toute la nuit.</li>
   </ul>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Même si ça va mieux au matin, ça compte. Dis-lui : « On va voir quelqu'un ensemble. » La Maison des ados reçoit les ados avec ou sans leurs parents ; appelle avant, pour savoir quand venir.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:3114"><span class="ic">📞</span><span><b>3114</b><small>Aussi pour toi, pour savoir comment l'accompagner</small></span></a>
   </div>
 
@@ -1055,7 +1084,7 @@
       <button class="bulle"><q>Est-ce que ça saigne beaucoup ? Est-ce que tu as besoin qu'on appelle quelqu'un pour ça ?</q></button>
       <button class="bulle"><q>Je ne vais pas te juger. Je ne veux juste pas que tu restes seul·e avec ça ce soir.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
 
@@ -1065,11 +1094,11 @@
     <li>Tu peux la montrer à un adulte de confiance <em>si</em> c'est pour avoir de l'aide, en le disant à ton ami·e.</li>
   </ul>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Se faire du mal peut être une façon de faire face à une souffrance. Ça mérite une aide, parfois des soins, et ça commence par en parler à quelqu'un qui sait. Propose d'y aller ensemble.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236, anonyme, gratuit, 9h-23h</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
   </div>
@@ -1114,7 +1143,7 @@
       <button class="bulle"><q>Ce que tu décris, ce n'est pas toi le problème.</q></button>
       <button class="bulle"><q>On peut choisir ensemble à qui en parler. Mais si tu es en danger, je t'aide à chercher de l'aide.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <div class="urgence">
@@ -1126,10 +1155,10 @@
     <a class="appel" href="tel:116006"><span class="ic">📞</span><span><b>116 006</b><small>France Victimes — tous âges, tous publics, 9h-20h, 7j/7, gratuit. À partir de 18 ans, c'est ta porte d'entrée</small></span></a>
   </div>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:3018"><span class="ic">📱</span><span><b>3018</b><small>Harcèlement, contrôle par le téléphone, photos qui circulent — 9h-23h, 7j/7</small></span></a>
     <a class="appel web" href="https://www.3018.fr" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat 3018</b><small>Par écrit, sur 3018.fr — 9h-23h, 7j/7</small></span></a>
   </div>
@@ -1178,7 +1207,7 @@
       <button class="bulle"><q>Viens avec moi, on va chercher de l'aide. Dis-moi ce que tu as pris, si tu le sais.</q></button>
       <button class="bulle"><q>Je reste avec toi. Je ne te lâche pas, et je ne te juge pas.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">🛡️</span>Pour les prochaines soirées</h3>
@@ -1194,10 +1223,10 @@
     <a class="appel web" href="https://www.drogues-info-service.fr" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat et adresses</b><small>drogues-info-service.fr — tchat, et la liste des Consultations jeunes consommateurs près de chez toi</small></span></a>
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236, anonyme, gratuit, 9h-23h — pour parler de ce qui s'est passé</small></span></a>
   </div>
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Les Consultations jeunes consommateurs reçoivent les 12-25 ans, et aussi les parents, gratuitement et en toute confidentialité, pour faire le point sans jugement : une question, une inquiétude, une envie de réduire. Elles sont dans les Maisons des ados ou les centres d'addictologie. Adresses sur drogues-info-service.fr.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
   </div>
 
   <div class="toi">
@@ -1249,7 +1278,7 @@
       <button class="bulle"><q>J'ai pris quelque chose et je me sens pas bien. Tu peux venir, ou m'appeler ?</q></button>
       <button class="bulle"><q>Je me pose des questions sur ce que je consomme. Je peux t'en parler, sans que tu juges ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
   <h3><span class="emo">📞</span>Pour les questions, sans urgence</h3>
   <div class="appels">
@@ -1257,10 +1286,10 @@
     <a class="appel web" href="https://www.drogues-info-service.fr" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat et adresses</b><small>drogues-info-service.fr — tchat, et la liste des Consultations jeunes consommateurs près de chez toi</small></span></a>
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236, anonyme, gratuit, 9h-23h — pour parler de ce qui s'est passé</small></span></a>
   </div>
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Les Consultations jeunes consommateurs reçoivent les 12-25 ans, et aussi les parents, gratuitement et en toute confidentialité, pour faire le point sans jugement : une question, une inquiétude, une envie de réduire. Elles sont dans les Maisons des ados ou les centres d'addictologie. Adresses sur drogues-info-service.fr.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
   </div>
 
   <div class="toi">
@@ -1307,7 +1336,7 @@
       <button class="bulle"><q>Je ne suis pas en colère, je veux juste savoir que tu vas bien. Dis-moi où tu es, je viens te chercher.</q></button>
       <button class="bulle"><q>On parlera de tout ça demain, calmement. Ce soir, l'important c'est que tu sois en sécurité.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
   <h3><span class="emo">📞</span>Pour les questions, sans urgence</h3>
   <div class="appels">
@@ -1315,10 +1344,10 @@
     <a class="appel web" href="https://www.drogues-info-service.fr" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat et adresses</b><small>drogues-info-service.fr — tchat, et la liste des Consultations jeunes consommateurs près de chez vous</small></span></a>
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236, anonyme, gratuit, 9h-23h — votre ado peut y parler, sans vous</small></span></a>
   </div>
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Les Consultations jeunes consommateurs reçoivent les 12-25 ans, et aussi les parents, gratuitement et en toute confidentialité, pour faire le point sans jugement : une question, une inquiétude, une envie de réduire. Elles sont dans les Maisons des ados ou les centres d'addictologie. Adresses sur drogues-info-service.fr.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
   </div>
 
   <div class="toi">
@@ -1348,14 +1377,14 @@
       <button class="bulle"><q>Pas besoin de répondre. Je pense à toi, je repasse demain.</q></button>
       <button class="bulle"><q>J'ai remarqué que tu n'étais plus là, et ça me manque. Ça va, toi ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Si ça s'installe, ou si c'est brutal, n'attends pas : dis-le à un adulte qui le/la connaît. Ce n'est pas le/la balancer, c'est faire venir de l'aide.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
   </div>
@@ -1392,14 +1421,14 @@
       <div class="aide">Messages à copier et à envoyer toi-même</div>
       <button class="bulle"><q>Je suis là. On respire calmement, et si ça ne passe pas on appelle de l'aide.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Si ça revient chaque matin avant le lycée, ce n'est pas un caprice, ça se soigne bien. Propose d'en parler à l'infirmerie ou à la Maison des ados.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
   </div>
   <p class="note">Pour comprendre : <button class="lien" data-go="sm-anx">Angoisse et anxiété</button>. Des exercices à proposer quand ça va mieux : <button class="lien" data-go="outils">Ressources &amp; exercices</button>.</p>
 </section>
@@ -1423,15 +1452,15 @@
       <div class="aide">Messages à copier et à envoyer toi-même</div>
       <button class="bulle"><q>Je ne sais pas si c'est grave, mais je préfère te demander : ça va, toi ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <div class="appels">
     <a class="appel" href="tel:3114"><span class="ic">📞</span><span><b>3114</b><small>Tu peux appeler pour un·e ami·e, ils t'aident à y voir clair</small></span></a>
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
   </div>
 </section>
 
@@ -1480,7 +1509,7 @@
       <button class="bulle"><q>Il y a le 119, c'est fait exactement pour ça. On regarde ensemble ?</q></button>
       <button class="bulle"><q>Demain, on va voir l'infirmière ensemble. Je viens avec toi.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
 
@@ -1492,11 +1521,11 @@
     <li>Lui demander des preuves.</li>
   </ul>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Un adulte de l'école : l'infirmière, la CPE, l'assistante sociale. C'est leur rôle de le/la protéger, et ils savent faire. Tu peux l'accompagner jusqu'à la porte.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:3114"><span class="ic">📞</span><span><b>3114</b><small>Si tu penses à mourir — 24h/24, gratuit, échange confidentiel avec un professionnel</small></span></a>
   </div>
 
@@ -1552,7 +1581,7 @@
       <button class="bulle"><q>On garde les captures et on appelle le 3018 ensemble. Ils savent quoi faire.</q></button>
       <button class="bulle"><q>Demain je viens avec toi, on en parle à l'infirmière ou à la CPE.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
 
@@ -1571,11 +1600,11 @@
     <li>Partager la photo ou la rumeur « pour montrer ».</li>
   </ul>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Un adulte de l'école, avec ce que vous avez pu garder. Il y a un référent harcèlement dans chaque collège et lycée. Si rien ne bouge, le 3018 sait à qui écrire.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
   </div>
 
   <div class="toi">
@@ -1625,7 +1654,7 @@
       <button class="bulle"><q>Tu es en sécurité, là ? Cette personne peut venir ce soir ?</q></button>
       <button class="bulle"><q>On n'est pas obligés de tout dire à tout le monde. Mais on va trouver un adulte qui sait protéger. Je t'accompagne.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
 
@@ -1646,11 +1675,11 @@
     <li>Promettre le secret total. Tu peux dire : « on choisit ensemble à qui, mais je ne te laisse pas en danger. »</li>
   </ul>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Un adulte qui sait protéger : l'infirmière, l'assistante sociale de l'école, la Maison des ados, un médecin. Pas forcément les parents. L'important, c'est quelqu'un en dehors du cercle de la personne qui fait du mal.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
   </div>
 
   <div class="toi">
@@ -1692,15 +1721,15 @@
       <button class="bulle"><q>Je vois que c'est dur au lycée en ce moment. Je suis là. On y va ensemble demain ?</q></button>
       <button class="bulle"><q>Si tu veux, on va voir l'infirmière à la pause. Je t'attends devant.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">📞</span>Le relais</h3>
   <div class="appels">
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 — anonyme, gratuit, il/elle peut appeler seul·e</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:3018"><span class="ic">📱</span><span><b>3018</b><small>Si c'est du harcèlement — 9h-23h, 7j/7</small></span></a>
     <a class="appel web" href="https://www.3018.fr" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat 3018</b><small>Par écrit, sur 3018.fr — 9h-23h, 7j/7</small></span></a>
   </div>
@@ -1743,15 +1772,15 @@
       <button class="bulle"><q>Je vais pas bien du tout. Je pense à mourir. Tu peux rester avec moi ce soir ?</q></button>
       <button class="bulle"><q>J'ai besoin que tu appelles le 3114 avec moi. Je sais pas le faire seul·e.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Même si ça va mieux au matin, ça compte. Un médecin, la Maison des ados, l'infirmière scolaire : quelqu'un qui sait, dans la journée.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 — anonyme, gratuit, 9h-23h</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
   </div>
@@ -1804,7 +1833,7 @@
       <button class="bulle"><q>Chez moi, ça se passe mal. J'ai besoin d'en parler à quelqu'un.</q></button>
       <button class="bulle"><q>Je ne veux pas que ça fasse d'histoires, mais j'ai peur de rentrer.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
 
@@ -1813,8 +1842,8 @@
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 — anonyme, gratuit, 9h-23h</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
     <a class="appel" href="tel:3114"><span class="ic">📞</span><span><b>3114</b><small>Si tu penses à mourir — 24h/24, gratuit, échange confidentiel avec un professionnel</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
   </div>
 
   <div class="toi">
@@ -1868,7 +1897,7 @@
       <button class="bulle"><q>Je me fais harceler depuis un moment. J'ai des captures. Je peux vous voir aujourd'hui ?</q></button>
       <button class="bulle"><q>J'ai peur de venir en cours à cause de certaines personnes. Qu'est-ce qu'on peut faire ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
 
@@ -1887,11 +1916,11 @@
     <li>« Supprime tout, oublie. » Les messages peuvent servir de preuves : demande au 3018 comment les conserver en sécurité.</li>
   </ul>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Il y a un référent harcèlement dans chaque collège et lycée. Si tu ne sais pas qui c'est, l'infirmière ou la CPE le savent. Et si rien ne bouge, le 3018 sait à qui écrire.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
   </div>
 
   <div class="toi">
@@ -1940,7 +1969,7 @@
       <button class="bulle"><q>Quelqu'un me fait du mal. Je ne veux pas tout raconter tout de suite, mais j'ai besoin d'aide.</q></button>
       <button class="bulle"><q>Je ne me sens pas en sécurité avec quelqu'un. Vous pouvez m'aider sans que ça revienne à cette personne ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
 
@@ -1961,11 +1990,11 @@
     <li>« Si tu parles, ça va être pire. » Parler à un adulte qui sait protéger, c'est ce qui peut faire que ça s'arrête. Et tu n'es pas responsable si tu n'as pas pu parler avant.</li>
   </ul>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Un médecin peut constater, soigner, et écrire ce qu'il voit. Tu n'es pas obligé·e de porter plainte pour être aidé·e. La Maison des ados reçoit aussi pour ça.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
   </div>
 
   <div class="toi">
@@ -2021,7 +2050,7 @@
       <button class="bulle"><q>Je me pose des questions sur ma relation. Je peux t'en parler, sans que tu juges ?</q></button>
       <button class="bulle"><q>Je ne sais pas si j'exagère. Tu peux m'aider à y voir clair ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <div class="urgence">
@@ -2040,10 +2069,10 @@
     <li>« Tout le monde fait ça en couple. » Non. Se sentir surveillé·e, contrôlé·e ou forcé·e, ce n'est pas normal, même si on le voit partout.</li>
   </ul>
 
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:3018"><span class="ic">📱</span><span><b>3018</b><small>Harcèlement, contrôle par le téléphone, photos qui circulent — 9h-23h, 7j/7</small></span></a>
     <a class="appel web" href="https://www.3018.fr" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat 3018</b><small>Par écrit, sur 3018.fr — 9h-23h, 7j/7</small></span></a>
   </div>
@@ -2086,15 +2115,15 @@
       <button class="bulle"><q>Ça va pas au lycée en ce moment. Je peux venir vous parler cinq minutes ?</q></button>
       <button class="bulle"><q>J'ai du mal à venir en cours. Est-ce qu'on peut trouver une solution ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">📞</span>Le relais</h3>
   <div class="appels">
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 — anonyme, gratuit, 9h-23h</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:3018"><span class="ic">📱</span><span><b>3018</b><small>Si c'est du harcèlement — 9h-23h, 7j/7</small></span></a>
     <a class="appel web" href="https://www.3018.fr" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat 3018</b><small>Par écrit, sur 3018.fr — 9h-23h, 7j/7</small></span></a>
   </div>
@@ -2138,7 +2167,7 @@
       <button class="bulle"><q>J'ai quelque chose de difficile à dire, et j'ai peur de ce qui va se passer après. Vous pouvez d'abord m'expliquer ce que vous feriez ?</q></button>
       <button class="bulle"><q>Je veux en parler, mais pas que cette personne le sache. C'est possible ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">📞</span>Des personnes pour t'aider</h3>
@@ -2186,14 +2215,14 @@
       <button class="bulle"><q>Je me suis fait du mal ce soir. J'ai pas envie d'en parler longtemps, mais je veux pas rester seul·e.</q></button>
       <button class="bulle"><q>Est-ce que tu peux m'aider à voir quelqu'un demain ? Je sais pas par où commencer.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
   <h3><span class="emo">📞</span>Le relais</h3>
   <div class="appels">
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 — anonyme, gratuit, 9h-23h</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
   </div>
   <div class="toi">
     <p><strong>💛 Et toi ?</strong>Tu mérites de l'aide, et pas seulement pour la blessure. Ce qui déborde a le droit d'être entendu.</p>
@@ -2224,13 +2253,13 @@
       <div class="aide">Messages à copier et à envoyer toi-même</div>
       <button class="bulle"><q>Je panique, là. Tu peux m'appeler ou rester en message avec moi ?</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
-  <h3><span class="emo">🌅</span>Et demain</h3>
+  <h3><span class="emo">💬</span>Pour en parler</h3>
   <p class="note">Si ça revient souvent, ou chaque matin avant les cours, ce n'est pas un caprice, et ça se soigne bien. Généraliste, infirmière scolaire ou Maison des ados.</p>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 — anonyme, gratuit, 9h-23h</small></span></a>
     <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
   </div>
@@ -2265,14 +2294,14 @@
       <div class="aide">Messages à copier et à envoyer vous-même</div>
       <button class="bulle"><q>Bonjour, mon enfant [prénom], en classe de [classe], subit depuis [durée] des faits répétés : [faits]. Je demande un rendez-vous rapide avec le référent harcèlement et la mise en place d'une protection.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
   <h3><span class="emo">📞</span>Le relais</h3>
   <div class="appels">
     <a class="appel rouge" href="tel:3018"><span class="ic">📱</span><span><b>3018</b><small>Harcèlement à l'école et en ligne — 9h-23h, 7j/7, gratuit. Aussi pour les parents</small></span></a>
     <a class="appel web" href="https://www.3018.fr" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat 3018</b><small>Par écrit, sur 3018.fr — 9h-23h, 7j/7</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h ; reçoit aussi les parents</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h ; reçoit aussi les parents</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des adolescents 06</b><small>07 85 27 35 31 — SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
   </div>
   <h3><span class="emo">🚫</span>Ce qui ne marche pas</h3>
   <ul class="simple nope">
@@ -2361,7 +2390,7 @@
       <button class="bulle po po-ami"><q>Je te trouve différent·e en ce moment. Je ne sais pas ce qui se passe, mais je suis là si tu veux en parler.</q></button>
       <button class="bulle po po-parent"><q>J'ai l'impression que quelque chose a changé pour toi ces temps-ci. Je ne veux pas te forcer à parler, juste te dire que je suis là.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">🧑‍⚕️</span>À qui s'adresser</h3>
@@ -2372,7 +2401,7 @@
     <li>La Maison des ados : un accueil sans avance de frais, pour faire le point.</li>
   </ul>
   <div class="appels">
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 — anonyme, gratuit, 9h-23h, pour les 12-25 ans</small></span></a>
     <a class="appel web" href="https://monsoutienpsy.ameli.fr" target="_blank" rel="noopener"><span class="ic">🧑‍⚕️</span><span><b>Mon soutien psy</b><small>Annuaire des psychologues partenaires, sur monsoutienpsy.ameli.fr</small></span></a>
   </div>
@@ -2431,7 +2460,7 @@
       <button class="bulle po po-ami"><q>J'ai l'impression que tu stresses beaucoup en ce moment. Tu veux m'en parler ? Je ne suis pas là pour juger.</q></button>
       <button class="bulle po po-parent"><q>J'ai remarqué que tu avais l'air très inquiet·ète ces temps-ci. Je ne veux pas te mettre la pression, juste comprendre comment t'aider.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">🧑‍⚕️</span>À qui s'adresser</h3>
@@ -2442,7 +2471,7 @@
   </ul>
   <div class="appels">
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 — anonyme, gratuit, 9h-23h, pour les 12-25 ans</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
     <a class="appel web" href="https://monsoutienpsy.ameli.fr" target="_blank" rel="noopener"><span class="ic">🧑‍⚕️</span><span><b>Mon soutien psy</b><small>Jusqu'à 12 séances remboursées par an, sur monsoutienpsy.ameli.fr</small></span></a>
   </div>
   <p class="src">Sources : Psycom, « Anxiété, phobies et TOC » (publié sur Santé.fr, mis à jour en juillet 2026) ; info.gouv.fr, « Mon soutien psy ». Vérifié le 13 novembre 2026.</p>
@@ -2497,7 +2526,7 @@
       <button class="bulle po po-ami"><q>Je te trouve différent·e en ce moment, et je m'inquiète un peu. Je suis là si tu veux en parler, et je peux t'accompagner voir quelqu'un.</q></button>
       <button class="bulle po po-parent"><q>Je vois que c'est difficile pour toi en ce moment. Je ne te demande pas d'aller mieux tout de suite. J'aimerais qu'on trouve ensemble quelqu'un à qui en parler.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">🧑‍⚕️</span>À qui s'adresser</h3>
@@ -2508,7 +2537,7 @@
   </ul>
   <div class="appels">
     <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 — anonyme, gratuit, 9h-23h, pour les 12-25 ans</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
     <a class="appel web" href="https://monsoutienpsy.ameli.fr" target="_blank" rel="noopener"><span class="ic">🧑‍⚕️</span><span><b>Mon soutien psy</b><small>Jusqu'à 12 séances remboursées par an, sur monsoutienpsy.ameli.fr</small></span></a>
   </div>
   <p class="src">Sources : Santé.fr, dossier « Je me sens déprimé·e, dois-je m'inquiéter ? » (ministère de la Santé, Santé publique France, Psycom, HAS), mis à jour en juillet 2026 ; info.gouv.fr, « Mon soutien psy ». Vérifié le 13 novembre 2026.</p>
@@ -2582,7 +2611,7 @@
       <button class="bulle po po-ami"><q>Ce que tu me racontes m'inquiète un peu, et je te crois : pour toi c'est réel. J'aimerais qu'on demande un avis médical. Je peux venir avec toi.</q></button>
       <button class="bulle po po-parent"><q>Je te crois quand tu me dis ce que tu entends ou ce que tu vois. Ça doit être difficile. On va demander un avis médical ensemble, je reste avec toi.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
   <p class="note po po-moi">Ça a commencé après une consommation ? Voir aussi <button class="lien" data-go="sm-conso">« Depuis que j'ai consommé, quelque chose m'inquiète »</button>.</p>
   <p class="note po po-ami po-parent">Ça a commencé après une consommation ? Voir aussi <button class="lien" data-go="sm-conso">« Depuis qu'il ou elle a consommé, quelque chose m'inquiète »</button>.</p>
@@ -2665,7 +2694,7 @@
       <button class="bulle po po-ami"><q>Depuis la soirée, je te trouve différent·e et je m'inquiète. On peut aller voir un médecin ensemble ? Je ne te juge pas.</q></button>
       <button class="bulle po po-parent"><q>Je ne suis pas là pour te faire la morale. Je vois que ça ne va pas depuis que tu as consommé, et je voudrais qu'on demande un avis médical ensemble.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">🧑‍⚕️</span>À qui s'adresser</h3>
@@ -2741,7 +2770,7 @@
       <button class="bulle po po-ami"><q>Tu m'as dit pour ton diagnostic. Ça ne change pas ce que tu es pour moi. Tu veux m'expliquer ce que tu vis, ou juste qu'on fasse un truc ensemble ?</q></button>
       <button class="bulle po po-parent"><q>Je ne comprends pas encore tout, mais je suis là. On va chercher les réponses ensemble, avec l'équipe qui te suit.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">🧑‍⚕️</span>À qui s'adresser</h3>
@@ -2971,7 +3000,7 @@
       <button class="bulle po po-ami"><q>La façon dont il/elle te parle, ce n'est pas normal, et ce n'est pas ta faute. Je suis là.</q></button>
       <button class="bulle po po-parent"><q>J'ai entendu comment on te parle. Tu ne mérites pas ça, et je suis là quand tu veux en parler.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <p class="resp"><span class="po po-moi">Si tu subis des violences, tu n'en es pas responsable. Tu as le droit d'être aidé·e.</span><span class="po po-ami">La personne qui subit des violences n'en est pas responsable. Tu peux la soutenir sans gérer cela seul·e.</span><span class="po po-parent">Votre enfant ou votre proche n'est pas responsable des violences subies. Vous pouvez l'aider et vous faire accompagner.</span></p>
@@ -3037,7 +3066,7 @@
       <button class="bulle po po-ami"><q>J'ai l'impression que tu fais attention à tout pour éviter ses réactions. Ça m'inquiète, et je suis là.</q></button>
       <button class="bulle po po-parent"><q>J'ai l'impression que tu n'es plus libre de tes choix. Je ne te juge pas, je m'inquiète pour toi.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <p class="resp"><span class="po po-moi">Si tu subis des violences, tu n'en es pas responsable. Tu as le droit d'être aidé·e.</span><span class="po po-ami">La personne qui subit des violences n'en est pas responsable. Tu peux la soutenir sans gérer cela seul·e.</span><span class="po po-parent">Votre enfant ou votre proche n'est pas responsable des violences subies. Vous pouvez l'aider et vous faire accompagner.</span></p>
@@ -3103,7 +3132,7 @@
       <button class="bulle po po-ami"><q>Tu n'es pas fou/folle et tu n'exagères pas. Ce que tu ressens compte, et je te crois.</q></button>
       <button class="bulle po po-parent"><q>Je te crois. Tu n'as rien à prouver, et tu n'as pas à décider quoi que ce soit aujourd'hui.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <p class="resp"><span class="po po-moi">Si tu subis des violences, tu n'en es pas responsable. Tu as le droit d'être aidé·e.</span><span class="po po-ami">La personne qui subit des violences n'en est pas responsable. Tu peux la soutenir sans gérer cela seul·e.</span><span class="po po-parent">Votre enfant ou votre proche n'est pas responsable des violences subies. Vous pouvez l'aider et vous faire accompagner.</span></p>
@@ -3169,7 +3198,7 @@
       <button class="bulle po po-ami"><q>Si tu veux, on appelle le 3018 ensemble depuis mon téléphone. Ils pourront nous aider à choisir les démarches les plus sûres selon ta situation.</q></button>
       <button class="bulle po po-parent"><q>Ton téléphone, c'est ta vie privée, y compris en couple. Si quelqu'un te le contrôle, on peut demander conseil ensemble.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <p class="resp"><span class="po po-moi">Si tu subis des violences, tu n'en es pas responsable. Tu as le droit d'être aidé·e.</span><span class="po po-ami">La personne qui subit des violences n'en est pas responsable. Tu peux la soutenir sans gérer cela seul·e.</span><span class="po po-parent">Votre enfant ou votre proche n'est pas responsable des violences subies. Vous pouvez l'aider et vous faire accompagner.</span></p>
@@ -3235,7 +3264,7 @@
       <button class="bulle po po-ami"><q>Tu me manques. Pas de pression, je suis là quand tu veux, même pour dix minutes.</q></button>
       <button class="bulle po po-parent"><q>Je ne te demande pas de choisir. Je veux juste continuer à te voir.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <p class="resp"><span class="po po-moi">Si tu subis des violences, tu n'en es pas responsable. Tu as le droit d'être aidé·e.</span><span class="po po-ami">La personne qui subit des violences n'en est pas responsable. Tu peux la soutenir sans gérer cela seul·e.</span><span class="po po-parent">Votre enfant ou votre proche n'est pas responsable des violences subies. Vous pouvez l'aider et vous faire accompagner.</span></p>
@@ -3300,7 +3329,7 @@
       <button class="bulle po po-ami"><q>Je te crois. Ce n'est pas ta faute. On peut chercher de l'aide ensemble, à ton rythme.</q></button>
       <button class="bulle po po-parent"><q>Je te crois. Ce n'est pas ta faute. On va trouver quelqu'un pour t'aider, et je reste avec toi.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <p class="resp"><span class="po po-moi">Si tu subis des violences, tu n'en es pas responsable. Tu as le droit d'être aidé·e.</span><span class="po po-ami">La personne qui subit des violences n'en est pas responsable. Tu peux la soutenir sans gérer cela seul·e.</span><span class="po po-parent">Votre enfant ou votre proche n'est pas responsable des violences subies. Vous pouvez l'aider et vous faire accompagner.</span></p>
@@ -3367,7 +3396,7 @@
       <button class="bulle po po-ami"><q>Tu n'es pas responsable de ce qu'on te fait. Si tu veux, je viens avec toi voir un médecin ou appeler quelqu'un.</q></button>
       <button class="bulle po po-parent"><q>Ta sécurité passe avant tout le reste. Je suis là, et on va demander de l'aide ensemble.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <p class="resp"><span class="po po-moi">Si tu subis des violences, tu n'en es pas responsable. Tu as le droit d'être aidé·e.</span><span class="po po-ami">La personne qui subit des violences n'en est pas responsable. Tu peux la soutenir sans gérer cela seul·e.</span><span class="po po-parent">Votre enfant ou votre proche n'est pas responsable des violences subies. Vous pouvez l'aider et vous faire accompagner.</span></p>
@@ -3433,7 +3462,7 @@
       <button class="bulle po po-ami"><q>Ce que fait ton ex, ce n'est pas de l'amour, et ce n'est pas à toi de le gérer seul·e. On en parle à qui ?</q></button>
       <button class="bulle po po-parent"><q>Tu as dit stop, et ça doit suffire. On va demander de l'aide pour que ça s'arrête.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <p class="resp"><span class="po po-moi">Si tu subis des violences, tu n'en es pas responsable. Tu as le droit d'être aidé·e.</span><span class="po po-ami">La personne qui subit des violences n'en est pas responsable. Tu peux la soutenir sans gérer cela seul·e.</span><span class="po po-parent">Votre enfant ou votre proche n'est pas responsable des violences subies. Vous pouvez l'aider et vous faire accompagner.</span></p>
@@ -3522,7 +3551,7 @@
       <button class="bulle po po-ami"><q>Je m'inquiète pour toi. Tu n'es pas obligé·e de me raconter, je veux juste que tu saches que je suis là.</q></button>
       <button class="bulle po po-parent"><q>Je m'inquiète pour toi. Je ne te demande rien, je veux seulement que tu saches que tu peux me parler.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <p class="resp"><span class="po po-moi">Si tu subis des violences, tu n'en es pas responsable. Tu as le droit d'être aidé·e.</span><span class="po po-ami">La personne qui subit des violences n'en est pas responsable. Tu peux la soutenir sans gérer cela seul·e.</span><span class="po po-parent">Votre enfant ou votre proche n'est pas responsable des violences subies. Vous pouvez l'aider et vous faire accompagner.</span></p>
@@ -3569,7 +3598,7 @@
       <button class="bulle po po-parent"><q>Tu n'es pas responsable de ce qu'on te fait.</q></button>
       <button class="bulle po po-parent"><q>On peut chercher de l'aide ensemble.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
 
   <h3><span class="emo">⚠️</span>Deux situations où l'on ne garde pas pour soi</h3>
@@ -3646,7 +3675,7 @@
       <button class="bulle po po-ami"><q>Je te crois. Ce n'est pas ta faute. On va en parler à quelqu'un qui peut te protéger.</q></button>
       <button class="bulle po po-parent"><q>Je te crois. Ce n'est pas ta faute. On va en parler à quelqu'un qui peut te protéger.</q></button>
     </div>
-    <div class="pied">Aucun message n'est envoyé depuis SIGNAUX.</div>
+    <div class="pied">Aucun message n'est envoyé depuis Ava.</div>
   </div>
   <div class="appels">
     <a class="appel" href="tel:119"><span class="ic">📞</span><span><b>119</b><small>Pour toute personne inquiète pour un enfant — 24h/24, gratuit</small></span></a>
@@ -3690,7 +3719,7 @@
     <a class="appel web" href="https://arretonslesviolences.gouv.fr" target="_blank" rel="noopener noreferrer"><span class="ic">🗺️</span><span><b>Associations spécialisées</b><small>Annuaire officiel sur arretonslesviolences.gouv.fr</small></span></a>
     <a class="appel web" href="https://www.france-victimes.fr" target="_blank" rel="noopener noreferrer"><span class="ic">🤝</span><span><b>France Victimes</b><small>Associations d'aide aux victimes près de chez soi, sur france-victimes.fr — gratuit</small></span></a>
     <a class="appel web" href="https://fncidff.info" target="_blank" rel="noopener noreferrer"><span class="ic">⚖️</span><span><b>CIDFF</b><small>Information juridique gratuite et confidentielle, sur fncidff.info</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
   </div>
   <p class="note">Les autres aides déjà présentes dans SIGNAUX restent disponibles : <button class="lien" data-go="danger">tous les numéros d'urgence</button>.</p>
   <p class="src">Sources : service-public.gouv.fr, « Violences conjugales » (17, 112, 114, 3919) ; info.gouv.fr (3919, 114, tchat 24h/24) ; justice.fr, « Être écouté au 116 006 » (9h-20h, 7j/7) ; allo119.gouv.fr ; arretonslesviolences.gouv.fr ; fncidff.info ; 3018.fr. Vérifié le 13 novembre 2026.</p>
@@ -3763,7 +3792,7 @@
     <a class="appel web" href="https://fncidff.info" target="_blank" rel="noopener noreferrer"><span class="ic">⚖️</span><span><b>CIDFF</b><small>Information juridique gratuite et confidentielle — coordonnées sur fncidff.info</small></span></a>
     <a class="appel web" href="https://www.france-victimes.fr" target="_blank" rel="noopener noreferrer"><span class="ic">🤝</span><span><b>France Victimes</b><small>Aide aux victimes, gratuite — associations locales sur france-victimes.fr, ou 116 006</small></span></a>
     <a class="appel web" href="https://arretonslesviolences.gouv.fr" target="_blank" rel="noopener noreferrer"><span class="ic">🗺️</span><span><b>Associations spécialisées</b><small>Annuaire officiel sur arretonslesviolences.gouv.fr</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
     <a class="appel web" href="https://monsoutienpsy.ameli.fr" target="_blank" rel="noopener noreferrer"><span class="ic">🧑‍⚕️</span><span><b>Mon soutien psy</b><small>Séances remboursées chez un·e psychologue partenaire — conditions sur monsoutienpsy.ameli.fr</small></span></a>
   </div>
 
@@ -3788,7 +3817,7 @@
   <ul class="tuiles petites">
     <li style="--c:var(--citron)"><button class="tuile" data-go="quoi-comprendre"><span class="emo" aria-hidden="true">🔎</span><span class="t"><b>Comprendre ce qui se passe</b><span>Mettre des repères sur une situation floue</span></span><span class="chev" aria-hidden="true">›</span></button></li>
     <li style="--c:var(--menthe)"><button class="tuile" data-go="quoi-mots"><span class="emo" aria-hidden="true">💬</span><span class="t"><b>Trouver les mots pour répondre à quelqu'un</b><span>Des phrases à copier et à envoyer toi-même</span></span><span class="chev" aria-hidden="true">›</span></button></li>
-    <li style="--c:var(--ciel)"><button class="tuile" data-go="quoi-parler"><span class="emo" aria-hidden="true">🤝</span><span class="t"><b>Savoir à qui en parler</b><span>Un adulte, un numéro, un tchat</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--ciel)"><button class="tuile" data-go="parler"><span class="emo" aria-hidden="true">🤝</span><span class="t"><b>Savoir à qui en parler</b><span>Un adulte, un numéro, un tchat</span></span><span class="chev" aria-hidden="true">›</span></button></li>
     <li style="--c:var(--lilas)"><button class="tuile" data-go="quoi-qui"><span class="emo" aria-hidden="true">🤷</span><span class="t"><b>Je ne sais pas trop</b><span>On commence par une seule question</span></span><span class="chev" aria-hidden="true">›</span></button></li>
   </ul>
   <p class="note">Si quelqu'un risque d'être blessé maintenant : <button class="lien" data-go="danger">les numéros d'urgence</button>.</p>
@@ -3816,7 +3845,7 @@
 <section class="screen" id="quoi-mots" style="--c:var(--menthe)">
   <button class="retour" data-go="back">Retour</button>
   <div class="hero"><span class="emo" aria-hidden="true">💬</span><h2>Trouver les mots</h2>
-    <p class="intro">Dans chaque fiche, il y a des messages à copier et à envoyer toi-même. Aucun message n'est envoyé depuis SIGNAUX.</p></div>
+    <p class="intro">Dans chaque fiche, il y a des messages à copier et à envoyer toi-même. Aucun message n'est envoyé depuis Ava.</p></div>
   <h3><span class="emo">👀</span>Pour répondre à quelqu'un qui t'inquiète</h3>
   <ul class="tuiles petites">
     <li style="--c:var(--citron)"><button class="tuile" data-go="doute" data-porte-set="ami"><span class="emo" aria-hidden="true">🤔</span><span class="t"><b>Pas sûr·e</b><span>Je ne sais pas ce qui se passe ni si c'est grave</span></span><span class="chev" aria-hidden="true">›</span></button></li>
@@ -3832,30 +3861,6 @@
   <p class="note">Si quelqu'un risque d'être blessé maintenant : <button class="lien" data-go="danger">les numéros d'urgence</button>.</p>
 </section>
 
-<section class="screen" id="quoi-parler" style="--c:var(--ciel)">
-  <button class="retour" data-go="back">Retour</button>
-  <div class="hero"><span class="emo" aria-hidden="true">🤝</span><h2>Savoir à qui en parler</h2>
-    <p class="intro">Pour toi ou pour un pote : tu peux appeler ou écrire sans tout expliquer.</p></div>
-  <h3><span class="emo">📞</span>Des personnes pour t'aider</h3>
-  <div class="appels">
-    <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236, anonyme, gratuit, 9h-23h</small></span></a>
-    <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
-    <a class="appel" href="tel:3114"><span class="ic">📞</span><span><b>3114</b><small>Si tu penses à mourir. 24h/24, gratuit, confidentiel</small></span></a>
-    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
-    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
-  </div>
-  <h3><span class="emo">🫶</span>Si c'est pour toi</h3>
-  <ul class="tuiles petites">
-    <li style="--c:var(--citron)"><button class="tuile" data-go="oser" data-porte-set="moi"><span class="emo" aria-hidden="true">🫣</span><span class="t"><b>Je sais pas comment en parler</b><span>Je vais mal, mais je ne sais pas par où commencer</span></span><span class="chev" aria-hidden="true">›</span></button></li>
-    <li style="--c:var(--lilas)"><button class="tuile" data-go="peur" data-porte-set="moi"><span class="emo" aria-hidden="true">🤐</span><span class="t"><b>J'ai peur de parler</b><span>J'ai peur de ce qui arrivera si j'en parle</span></span><span class="chev" aria-hidden="true">›</span></button></li>
-    <li style="--c:var(--menthe)"><button class="tuile" data-go="suivi" data-porte-set="moi"><span class="emo" aria-hidden="true">👩‍⚕️</span><span class="t"><b>Je suis suivi·e, mais ça va moins bien</b><span>J'ai déjà un psy, mais je n'ose pas le déranger, ou il/elle n'est pas joignable</span></span><span class="chev" aria-hidden="true">›</span></button></li>
-  </ul>
-  <h3><span class="emo">👀</span>Si c'est pour quelqu'un</h3>
-  <ul class="tuiles petites">
-    <li style="--c:var(--citron)"><button class="tuile" data-go="doute" data-porte-set="ami"><span class="emo" aria-hidden="true">🤔</span><span class="t"><b>Pas sûr·e</b><span>Je ne sais pas ce qui se passe ni si c'est grave</span></span><span class="chev" aria-hidden="true">›</span></button></li>
-  </ul>
-  <p class="note">Si quelqu'un risque d'être blessé maintenant : <button class="lien" data-go="danger">les numéros d'urgence</button>.</p>
-</section>
 
 <section class="screen" id="quoi-qui" style="--c:var(--lilas)">
   <button class="retour" data-go="back">Retour</button>
@@ -3890,18 +3895,64 @@
 </section>
 
 
+<!-- ===== v18.2 — JE VEUX PARLER À QUELQU'UN : services externes vérifiés. Aucun champ libre, aucun envoi, personne d'Ava en ligne. ===== -->
+<section class="screen" id="parler" style="--c:var(--ciel)">
+  <button class="retour" data-go="back">Retour</button>
+  <div class="hero"><span class="emo" aria-hidden="true">🤝</span><h2>Je veux parler à quelqu'un</h2>
+    <p class="intro po po-jeune">Tu préfères écrire, appeler ou rencontrer quelqu'un ? Choisis ce qui te convient. Tu contactes directement le service que tu choisis : cette appli ne transmet rien, ni ton nom, ni ce que tu as cherché.</p>
+    <p class="intro po po-parent">Vous préférez écrire, appeler ou rencontrer quelqu'un ? Choisissez ce qui vous convient. Vous contactez directement le service choisi : cette appli ne transmet rien.</p></div>
+
+  <h3><span class="emo">✍️</span>Écrire</h3>
+  <div class="appels">
+    <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>12-25 ans, toute la France · par écrit sur filsantejeunes.com (site externe) · tous les jours 9h-22h · anonyme et gratuit</small></span></a>
+    <a class="appel web" href="https://www.3018.fr" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat 3018</b><small>Harcèlement, menaces, photo qui circule · sur 3018.fr (site externe) · 9h-23h, 7j/7</small></span></a>
+    <a class="appel web" href="https://www.allo119.gouv.fr" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat 119</b><small>Moins de 18 ans en danger, et toute personne inquiète · sur allo119.gouv.fr (site externe) · horaires sur le site</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">📱</span><span><b>SMS Maison des adolescents 06</b><small>Alpes-Maritimes · 07 85 27 35 31 · ouvre ton appli SMS · SMS uniquement, hors urgence, lun-ven 9h-17h</small></span></a>
+  </div>
+
+  <h3><span class="emo">📞</span>Appeler</h3>
+  <div class="appels">
+    <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236 · 12-25 ans · tous les jours 9h-23h · anonyme et gratuit</small></span></a>
+    <a class="appel" href="tel:3114"><span class="ic">📞</span><span><b>3114</b><small>Si tu penses à mourir, ou pour quelqu'un qui y pense · 24h/24, gratuit, confidentiel</small></span></a>
+    <a class="appel" href="tel:119"><span class="ic">📞</span><span><b>119</b><small>Moins de 18 ans en danger, à la maison ou ailleurs · 24h/24, gratuit, n'apparaît pas sur la facture</small></span></a>
+    <a class="appel" href="tel:3018"><span class="ic">📞</span><span><b>3018</b><small>Harcèlement, en ligne ou à l'école · 9h-23h, 7j/7, gratuit</small></span></a>
+    <a class="appel" href="tel:116006"><span class="ic">📞</span><span><b>116 006</b><small>France Victimes : si tu as subi une violence, tous âges · 9h-20h, 7j/7, gratuit</small></span></a>
+  </div>
+
+  <h3><span class="emo">🏠</span>Rencontrer quelqu'un</h3>
+  <div class="appels">
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des adolescents 06 (Nice)</b><small>Alpes-Maritimes · 2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h · gratuit, reçoit aussi les parents</small></span></a>
+    <a class="appel web" href="https://monsoutienpsy.ameli.fr" target="_blank" rel="noopener noreferrer"><span class="ic">🧑‍⚕️</span><span><b>Mon soutien psy</b><small>Des séances remboursées chez un·e psychologue partenaire · conditions sur monsoutienpsy.ameli.fr (site externe)</small></span></a>
+  </div>
+  <p class="note po po-jeune">Ailleurs en France : une Maison des adolescents existe dans la plupart des départements, gratuite et confidentielle. Demande à l'infirmière scolaire ou à la CPE, ou cherche « Maison des adolescents » avec le nom de ton département.</p>
+  <p class="note po po-parent">Ailleurs en France : une Maison des adolescents existe dans la plupart des départements, gratuite et confidentielle, pour les jeunes et leurs parents. Cherchez « Maison des adolescents » avec le nom de votre département.</p>
+
+  <h3><span class="emo">🌙</span>Si le service est fermé</h3>
+  <ul class="simple">
+    <li>Le 3114 et le 119 répondent 24h/24.</li>
+    <li>Danger maintenant : le 15, le 17 ou le 112, et le 114 par SMS si tu ne peux pas parler.</li>
+  </ul>
+  <ul class="tuiles petites">
+    <li class="grave" style="--c:var(--alerte)"><button class="tuile" data-go="danger"><span class="emo" aria-hidden="true">🚨</span><span class="t"><b>J'ai besoin d'aide immédiatement</b><span>Tous les numéros d'urgence</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--abricot)"><button class="tuile" data-go="quoi"><span class="emo" aria-hidden="true">🧭</span><span class="t"><b>Je ne trouve pas ma situation</b><span>On commence par une question simple</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+  </ul>
+  <p class="src">Horaires vérifiés le 13 novembre 2026 : filsantejeunes.com, 3018.fr, allo119.gouv.fr, justice.fr (116 006), info.gouv.fr. En cas de doute, consulter directement le service.</p>
+</section>
+
 <section class="screen" id="apropos" style="--c:var(--abricot)">
   <button class="retour" data-go="back">Retour</button>
   <div class="hero"><span class="emo" aria-hidden="true">👩‍⚕️</span><h2>À propos de Cilli Flamand</h2>
     <p class="intro"><strong>Cilli Flamand</strong><br>Psychologue clinicienne et conceptrice de SIGNAUX<br>Spécialisée dans les violences psychologiques, l'emprise et le contrôle coercitif<br>RPPS : 10010043544</p></div>
 
-  <p class="note">SIGNAUX — « Ça commence par toi. » Prévention et repérage précoce en santé mentale. Conçu par Cilli Flamand, psychologue clinicienne.</p>
+  <p class="note">Ava est l'application gratuite du dispositif SIGNAUX — « Ça commence par toi. » Prévention et repérage précoce en santé mentale. Conçu par Cilli Flamand, psychologue clinicienne.</p>
 
-  <p class="note">SIGNAUX est un prototype : son évaluation est à venir. Ce n'est ni un service de consultation, ni un service d'urgence.</p>
+  <p class="note"><strong>AVA : Apprendre à Voir et à Agir.</strong> Repérer ce qui inquiète, trouver les mots pour en parler, savoir vers qui se tourner.</p>
+
+  <p class="note">Ava est un prototype : son évaluation est à venir. Ce n'est ni un service de consultation, ni un service d'urgence. Personne ne répond en direct dans l'appli.</p>
 
   <h3><span class="emo">🧭</span>Trois accès</h3>
   <div class="appels">
-    <button class="appel web" data-go="accueil" style="font:inherit;text-align:left;width:100%;cursor:pointer"><span class="ic">📱</span><span><b>Utiliser SIGNAUX gratuitement</b><small>C'est ici : l'application est gratuite et sans compte</small></span></button>
+    <button class="appel web" data-go="accueil" style="font:inherit;text-align:left;width:100%;cursor:pointer"><span class="ic">📱</span><span><b>Utiliser Ava gratuitement</b><small>C'est ici : l'application est gratuite et sans compte</small></span></button>
     <a class="appel web" href="consultations.html"><span class="ic">📅</span><span><b>Consulter Cilli Flamand</b><small>Consultations privées · Tarifs et rendez-vous</small></span></a>
     <a class="appel web" href="professionnels.html"><span class="ic">🤝</span><span><b>Travailler avec SIGNAUX</b><small>Professionnels : déploiement, formation, intervention, campagne de prévention</small></span></a>
   </div>
@@ -3942,7 +3993,7 @@
 <footer>
   <p>Cette page n'est pas un service d'urgence et ne remplace pas une personne. Elle ne demande ni compte ni données, et n'enregistre rien de ce que tu choisis. La recherche « Tape un mot » se fait entièrement sur ton appareil, dans les textes de cette page : les mots tapés ne sont ni envoyés, ni conservés. Comme pour tout site, l'hébergeur peut garder des traces techniques.</p>
   <p>« Quitter », en haut, ouvre une page neutre. Ça n'efface pas toutes les traces de ta visite. Si ton téléphone est surveillé, utilise si possible un appareil auquel cette personne n'a pas accès. Évite de changer des réglages ou d'effacer des traces si ça risque d'attirer son attention. Un message copié ou envoyé peut aussi laisser une trace.</p>
-  <p>SIGNAUX — prototype, Nice, 2026. Conçu par <strong>Cilli Flamand</strong>, psychologue clinicienne, à partir de retours de jeunes du territoire.</p>
+  <p>Ava, l'appli du dispositif SIGNAUX — prototype, Nice, 2026. Conçu par <strong>Cilli Flamand</strong>, psychologue clinicienne, à partir de retours de jeunes du territoire.</p>
   <p>© 2026 Cilli Flamand — textes, parcours et design. Tous droits réservés. Reproduction et adaptation interdites sans accord écrit.</p>
   <ul class="tuiles petites pro-tuile" style="margin:18px 0 14px">
     <li style="--c:var(--abricot)"><button class="tuile" data-go="apropos"><span class="emo" aria-hidden="true">👩‍⚕️</span><span class="t"><b>À propos de Cilli Flamand</b><span>Qui a conçu SIGNAUX, ses contenus de prévention.</span></span><span class="chev" aria-hidden="true">›</span></button></li>
@@ -3952,7 +4003,7 @@
   </ul>
   <details class="mentions">
     <summary>Mentions légales et confidentialité</summary>
-    <p><strong>Éditrice</strong> : Cilli Flamand, psychologue clinicienne (RPPS : 10010043544), Hyères (Var). SIGNAUX est un prototype à visée de prévention, gratuit pour ses utilisateurs, présenté au colloque international « Villes et Santé mentale », Nice, novembre 2026.</p>
+    <p><strong>Éditrice</strong> : Cilli Flamand, psychologue clinicienne (RPPS : 10010043544), Hyères (Var). Ava, l'application du dispositif SIGNAUX, est un prototype à visée de prévention, gratuit pour ses utilisateurs, présenté au colloque international « Villes et Santé mentale », Nice, novembre 2026.</p>
     <p><strong>Contact</strong> (questions sur le projet, partenariats) : <a href="mailto:cilliflamand4@gmail.com">cilliflamand4@gmail.com</a>. Cette adresse n'est pas un service d'écoute ni d'urgence : en cas de danger, appelez le 15, le 17 ou le 112.</p>
     <p><strong>Hébergement</strong> : GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
     <p><strong>Données</strong> : aucun compte, aucun formulaire, aucun cookie, aucun outil de mesure d'audience. Rien de ce qui est tapé dans la recherche n'est enregistré ni transmis : elle fonctionne dans le navigateur, sur les textes de cette page. Les messages « à copier » sont copiés sur votre appareil et envoyés par vous, jamais depuis cette page. L'hébergeur peut conserver des journaux techniques de connexion (adresse IP, pages chargées), comme pour tout site web, et les polices d'écriture sont chargées depuis Google Fonts.</p>
@@ -4036,7 +4087,7 @@
   // Les choix faits dans ce parcours ne sont ni mesurés ni envoyés.
   document.querySelectorAll('main > .screen').forEach(sec => {
     const id = sec.id;
-    if (ACCUEILS.includes(id) || id === 'danger' || id === 'apropos' || id === 'suggerer' || id === 'outils' || /^(quoi|p-|ex-)/.test(id) || id === 'parent') return;
+    if (ACCUEILS.includes(id) || id === 'danger' || id === 'apropos' || id === 'suggerer' || id === 'parler' || id === 'outils' || /^(quoi|p-|ex-)/.test(id) || id === 'parent') return;
     const p = document.createElement('p'); p.className = 'suite po po-jeune';
     p.innerHTML = '<button class="lien" data-go="quoi">Et maintenant, qu\u2019est-ce que je peux faire ?</button><button class="lien" data-go="suggerer" data-maquette>Suggérer une question (maquette)</button>';
     sec.appendChild(p);
@@ -4228,7 +4279,7 @@
     const vus = new Set(pri.map(f => f.id));
     // Voix, perceptions, impression d'être surveillé·e : jamais d'exercice de détente dans les résultats.
     const sansExo = /\b(voix|hallucin\w*|surveill\w*|parano\w*|visions?)\b/.test(nq);
-    const veutApropos = /\b(cilli|flamand|rendez vous|rdv|consultations?|a propos|conceptrice|qui a (cree|fait|concu))\b/.test(nq);
+    const veutApropos = /\b(cilli|flamand|ava|pourquoi ava|rendez vous|rdv|consultations?|a propos|conceptrice|qui a (cree|fait|concu))\b/.test(nq);
     const uniques = classes.filter(f => { if (f.id === 'apropos' && !veutApropos) return false; if (urgViol && !criseAff && /mourir$/.test(f.id)) return false; if (sansExo && (f.id === 'outils' || f.id.startsWith('ex-'))) return false; if (vus.has(f.id)) return false; vus.add(f.id); return true; });
     const out = [...pri, ...uniques].slice(0, 6); out.crise = criseAff; out.urgVoix = urgVoix; out.urgViol = urgViol; out.intox = intox; out.chantage = chantage; return out;
   };
@@ -4318,15 +4369,17 @@
       const res = chercher(q, hub);
       if (!res.length) {
         const d = document.createElement('div'); d.className = 'rien';
-        d.textContent = (vous ? 'Aucune fiche ne correspond à « ' : 'Aucune fiche ne correspond à « ') + q + (vous ? ' ». Vous pouvez parcourir les situations ci-dessous, ou revenir à l\u2019accueil.' : ' ». Tu peux parcourir les situations ci-dessous, ou revenir à l\u2019accueil.');
+        d.textContent = 'Aucune fiche ne correspond à « ' + q + (vous ? ' ». Vous ne trouvez pas votre situation ? Deux possibilités.' : ' ». Tu ne trouves pas ta situation ? Deux possibilités.');
         const act = document.createElement('div'); act.className = 'actions';
-        const b1 = document.createElement('button'); b1.type = 'button'; b1.className = 'chip'; b1.textContent = 'Parcourir les situations';
+        const b1 = document.createElement('button'); b1.type = 'button'; b1.className = 'chip'; b1.textContent = 'Voir les situations';
         b1.addEventListener('click', () => { input.value = ''; rendre(); const t = ecran.querySelector('.tuiles .tuile'); if (t) { t.scrollIntoView({behavior:'smooth', block:'start'}); t.focus({preventScroll:true}); } });
+        const b4 = document.createElement('button'); b4.type = 'button'; b4.className = 'chip'; b4.textContent = 'Trouver quelqu\u2019un à qui parler';
+        b4.addEventListener('click', () => { show('parler', false, b4); });
         const b2 = document.createElement('button'); b2.type = 'button'; b2.className = 'chip'; b2.textContent = (vous ? 'Retour à l\u2019accueil' : 'Retour à l\u2019accueil');
         b2.addEventListener('click', () => { input.value = ''; rendre(); show('accueil', true); });
         const b3 = document.createElement('button'); b3.type = 'button'; b3.className = 'chip'; b3.textContent = '🚨 Danger maintenant';
         b3.addEventListener('click', () => { show('danger', false, b3); });
-        act.append(b1, b2, b3); d.appendChild(act); zone.appendChild(d); return;
+        act.append(b1, b4, b2, b3); d.appendChild(act); zone.appendChild(d); return;
       }
       const titre = document.createElement('div'); titre.className = 'titre-res'; titre.textContent = res.length + (res.length > 1 ? ' fiches' : ' fiche') + ' pour « ' + q + ' »'; zone.appendChild(titre);
       const alerte = (t) => { const c = document.createElement('div'); c.className = 'rien alerte-urg'; c.setAttribute('role', 'alert'); c.textContent = t; zone.appendChild(c); };
