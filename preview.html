@@ -329,6 +329,16 @@
   .haut{background:linear-gradient(to bottom,var(--nuit) 88%,transparent)}
   footer{margin-bottom:12px}
   .rien.alerte-urg{border:2px solid var(--rouge);color:#fff;font-weight:800}
+
+  /* ===== v18.2 — porte d'orientation « Je ne sais pas quoi faire » ===== */
+  .tuiles.orienter{margin:16px 0 4px}
+  .suite{margin:30px 0 0;padding-top:18px;border-top:1px solid var(--trait);display:grid;gap:14px;justify-items:start;font-size:16.5px;font-weight:600}
+  .suite .lien{text-align:left;line-height:1.35}
+  .maquette-bandeau{margin:0 0 14px;padding:10px 14px;border-radius:14px;border:2px dashed var(--citron);color:var(--citron);font-weight:800;font-size:14.5px}
+  .sugg label{display:block;font-weight:800;font-size:18px;margin:0 0 8px;color:var(--papier)}
+  .sugg textarea{width:100%;min-height:120px;box-sizing:border-box;font:inherit;font-size:17px;padding:12px 14px;border-radius:16px;border:1.5px solid var(--trait);background:var(--nuit-2);color:var(--papier);resize:vertical}
+  .sugg textarea:focus-visible{outline:3px solid var(--abricot);outline-offset:2px}
+  .sugg .envoi{margin-top:12px;font:inherit;font-weight:800;font-size:17px;padding:12px 18px;border-radius:14px;border:0;background:var(--nuit-2);color:var(--papier-2);opacity:.6}
 </style>
 </head>
 <body data-porte="ami">
@@ -353,6 +363,9 @@
     <button type="button" class="az-btn" aria-expanded="false">Parcourir les mots A–Z</button>
     <div class="az" hidden></div>
   </form>
+  <ul class="tuiles petites orienter">
+    <li style="--c:var(--abricot)"><button class="tuile" data-go="quoi"><span class="emo" aria-hidden="true">🧭</span><span class="t"><b>Je ne sais pas quoi faire</b><span>Pour toi ou pour un pote, tu peux commencer ici.</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+  </ul>
   <h2 class="ou">Ou choisis une situation</h2>
   <ul class="tuiles">
     <li class="grave" style="--c:var(--alerte)"><button class="tuile" data-go="mourir"><span class="emo" aria-hidden="true">🆘</span><span class="t"><b>Parle de mourir</b><span>Parle d'en finir, envoie un message d'adieu</span></span><span class="chev" aria-hidden="true">›</span></button></li>
@@ -375,7 +388,7 @@
     <ul class="tuiles petites">
       <li style="--c:var(--abricot)"><button class="tuile" data-go="moi"><span class="emo" aria-hidden="true">🫶</span><span class="t"><b>C'est moi qui vais mal</b><span>Ouvrir la porte « C'est pour moi » : mal-être, harcèlement, relations, famille, substances, santé mentale</span></span><span class="chev" aria-hidden="true">›</span></button></li>
     </ul>
-    <p class="perso-note">Version 18.1 (prévisualisation) · prototype en cours de validation. Tests avec des jeunes et des parents prévus pour le pilote 2027.</p>
+    <p class="perso-note">Version 18.2 (prévisualisation) · prototype en cours de validation. Tests avec des jeunes et des parents prévus pour le pilote 2027.</p>
   </div>
 </section>
 
@@ -398,6 +411,9 @@
     <button type="button" class="az-btn" aria-expanded="false">Parcourir les mots A–Z</button>
     <div class="az" hidden></div>
   </form>
+  <ul class="tuiles petites orienter">
+    <li style="--c:var(--abricot)"><button class="tuile" data-go="quoi"><span class="emo" aria-hidden="true">🧭</span><span class="t"><b>Je ne sais pas quoi faire</b><span>Pour toi ou pour un pote, tu peux commencer ici.</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+  </ul>
   <h2 class="ou">Ou choisis une situation</h2>
   <ul class="tuiles">
     <li class="grave" style="--c:var(--alerte)"><button class="tuile" data-go="m-mourir"><span class="emo" aria-hidden="true">🆘</span><span class="t"><b>Je pense à mourir</b><span>Des idées noires, l'envie que ça s'arrête</span></span><span class="chev" aria-hidden="true">›</span></button></li>
@@ -417,7 +433,7 @@
     <li style="--c:var(--lilas)"><button class="tuile" data-go="sm"><span class="emo" aria-hidden="true">🧠</span><span class="t"><b>Santé mentale</b><span>Je me pose des questions.</span></span><span class="chev" aria-hidden="true">›</span></button></li>
     <li style="--c:var(--emeraude)"><button class="tuile" data-go="outils"><span class="emo" aria-hidden="true">🧰</span><span class="t"><b>Ressources &amp; exercices</b><span>Des outils pour souffler, à ton rythme.</span></span><span class="chev" aria-hidden="true">›</span></button></li>
   </ul>
-  <p class="perso-note">Version 18.1 (prévisualisation) · prototype en cours de validation. Cette page ne demande ni compte ni données.</p>
+  <p class="perso-note">Version 18.2 (prévisualisation) · prototype en cours de validation. Cette page ne demande ni compte ni données.</p>
 </section>
 
 <!-- ACCUEIL PARENTS -->
@@ -3764,6 +3780,116 @@
 </section>
 
 
+<!-- ===== v18.2 — ORIENTATION « Je ne sais pas quoi faire » (parcours jeunes). Aucun texte à saisir, aucun envoi, aucune mesure des choix. Chaque choix mène à des fiches existantes. ===== -->
+<section class="screen" id="quoi" style="--c:var(--abricot)">
+  <button class="retour" data-go="back">Retour</button>
+  <div class="hero"><span class="emo" aria-hidden="true">🧭</span><h2>Qu'est-ce qui t'aiderait, là, maintenant ?</h2>
+    <p class="intro">Pour toi ou pour un pote. Pas besoin de savoir expliquer : touche ce qui s'en rapproche le plus.</p></div>
+  <ul class="tuiles petites">
+    <li style="--c:var(--citron)"><button class="tuile" data-go="quoi-comprendre"><span class="emo" aria-hidden="true">🔎</span><span class="t"><b>Comprendre ce qui se passe</b><span>Mettre des repères sur une situation floue</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--menthe)"><button class="tuile" data-go="quoi-mots"><span class="emo" aria-hidden="true">💬</span><span class="t"><b>Trouver les mots pour répondre à quelqu'un</b><span>Des phrases à copier et à envoyer toi-même</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--ciel)"><button class="tuile" data-go="quoi-parler"><span class="emo" aria-hidden="true">🤝</span><span class="t"><b>Savoir à qui en parler</b><span>Un adulte, un numéro, un tchat</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--lilas)"><button class="tuile" data-go="quoi-qui"><span class="emo" aria-hidden="true">🤷</span><span class="t"><b>Je ne sais pas trop</b><span>On commence par une seule question</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+  </ul>
+  <p class="note">Si quelqu'un risque d'être blessé maintenant : <button class="lien" data-go="danger">les numéros d'urgence</button>.</p>
+</section>
+
+<section class="screen" id="quoi-comprendre" style="--c:var(--citron)">
+  <button class="retour" data-go="back">Retour</button>
+  <div class="hero"><span class="emo" aria-hidden="true">🔎</span><h2>Comprendre ce qui se passe</h2>
+    <p class="intro">Choisis la ligne qui te correspond.</p></div>
+  <h3><span class="emo">🫶</span>Si c'est pour toi</h3>
+  <ul class="tuiles petites">
+    <li style="--c:var(--citron)"><button class="tuile" data-go="sm-flou" data-porte-set="moi"><span class="emo" aria-hidden="true">💭</span><span class="t"><b>Je ne sais pas comment l'expliquer</b><span>Quelque chose a changé, sans savoir quoi</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--lilas)"><button class="tuile" data-go="sm" data-porte-set="moi"><span class="emo" aria-hidden="true">🧠</span><span class="t"><b>Santé mentale</b><span>Je me pose des questions.</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--abricot)"><button class="tuile" data-go="moi"><span class="emo" aria-hidden="true">🔍</span><span class="t"><b>Chercher avec un mot</b><span>Toutes les situations « C'est pour moi »</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+  </ul>
+  <h3><span class="emo">👀</span>Si c'est pour quelqu'un</h3>
+  <ul class="tuiles petites">
+    <li style="--c:var(--citron)"><button class="tuile" data-go="doute" data-porte-set="ami"><span class="emo" aria-hidden="true">🤔</span><span class="t"><b>Pas sûr·e</b><span>Je ne sais pas ce qui se passe ni si c'est grave</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--lilas)"><button class="tuile" data-go="sm" data-porte-set="ami"><span class="emo" aria-hidden="true">🧠</span><span class="t"><b>Santé mentale</b><span>Je me pose des questions.</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--abricot)"><button class="tuile" data-go="accueil"><span class="emo" aria-hidden="true">🔍</span><span class="t"><b>Chercher avec un mot</b><span>Toutes les situations « Je m'inquiète pour quelqu'un »</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+  </ul>
+  <p class="note">Si quelqu'un risque d'être blessé maintenant : <button class="lien" data-go="danger">les numéros d'urgence</button>.</p>
+</section>
+
+<section class="screen" id="quoi-mots" style="--c:var(--menthe)">
+  <button class="retour" data-go="back">Retour</button>
+  <div class="hero"><span class="emo" aria-hidden="true">💬</span><h2>Trouver les mots</h2>
+    <p class="intro">Dans chaque fiche, il y a des messages à copier et à envoyer toi-même. Aucun message n'est envoyé depuis SIGNAUX.</p></div>
+  <h3><span class="emo">👀</span>Pour répondre à quelqu'un qui t'inquiète</h3>
+  <ul class="tuiles petites">
+    <li style="--c:var(--citron)"><button class="tuile" data-go="doute" data-porte-set="ami"><span class="emo" aria-hidden="true">🤔</span><span class="t"><b>Pas sûr·e</b><span>Je ne sais pas ce qui se passe ni si c'est grave</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--lilas)"><button class="tuile" data-go="retrait" data-porte-set="ami"><span class="emo" aria-hidden="true">🔕</span><span class="t"><b>Disparaît</b><span>Ne répond plus, s'isole, ne vient plus en cours</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--alerte)"><button class="tuile" data-go="mourir" data-porte-set="ami"><span class="emo" aria-hidden="true">🆘</span><span class="t"><b>Parle de mourir</b><span>Parle d'en finir, envoie un message d'adieu</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--abricot)"><button class="tuile" data-go="accueil"><span class="emo" aria-hidden="true">🔍</span><span class="t"><b>Une autre situation</b><span>Toutes les situations « Je m'inquiète pour quelqu'un »</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+  </ul>
+  <h3><span class="emo">🫶</span>Pour parler de toi à quelqu'un</h3>
+  <ul class="tuiles petites">
+    <li style="--c:var(--citron)"><button class="tuile" data-go="oser" data-porte-set="moi"><span class="emo" aria-hidden="true">🫣</span><span class="t"><b>Je sais pas comment en parler</b><span>Je vais mal, mais je ne sais pas par où commencer</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--lilas)"><button class="tuile" data-go="peur" data-porte-set="moi"><span class="emo" aria-hidden="true">🤐</span><span class="t"><b>J'ai peur de parler</b><span>J'ai peur de ce qui arrivera si j'en parle</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+  </ul>
+  <p class="note">Si quelqu'un risque d'être blessé maintenant : <button class="lien" data-go="danger">les numéros d'urgence</button>.</p>
+</section>
+
+<section class="screen" id="quoi-parler" style="--c:var(--ciel)">
+  <button class="retour" data-go="back">Retour</button>
+  <div class="hero"><span class="emo" aria-hidden="true">🤝</span><h2>Savoir à qui en parler</h2>
+    <p class="intro">Pour toi ou pour un pote : tu peux appeler ou écrire sans tout expliquer.</p></div>
+  <h3><span class="emo">📞</span>Des personnes pour t'aider</h3>
+  <div class="appels">
+    <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236, anonyme, gratuit, 9h-23h</small></span></a>
+    <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
+    <a class="appel" href="tel:3114"><span class="ic">📞</span><span><b>3114</b><small>Si tu penses à mourir. 24h/24, gratuit, confidentiel</small></span></a>
+    <a class="appel" href="tel:0493261092"><span class="ic">🏠</span><span><b>Maison des ados 06</b><small>2A rue Raynardi, Nice — 04 93 26 10 92, lun-ven 9h-17h</small></span></a>
+    <a class="appel" href="sms:0785273531"><span class="ic">💬</span><span><b>SMS Maison des ados</b><small>07 85 27 35 31 — SMS uniquement, lun-ven 9h-17h, pas de réponse d'urgence</small></span></a>
+  </div>
+  <h3><span class="emo">🫶</span>Si c'est pour toi</h3>
+  <ul class="tuiles petites">
+    <li style="--c:var(--citron)"><button class="tuile" data-go="oser" data-porte-set="moi"><span class="emo" aria-hidden="true">🫣</span><span class="t"><b>Je sais pas comment en parler</b><span>Je vais mal, mais je ne sais pas par où commencer</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--lilas)"><button class="tuile" data-go="peur" data-porte-set="moi"><span class="emo" aria-hidden="true">🤐</span><span class="t"><b>J'ai peur de parler</b><span>J'ai peur de ce qui arrivera si j'en parle</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--menthe)"><button class="tuile" data-go="suivi" data-porte-set="moi"><span class="emo" aria-hidden="true">👩‍⚕️</span><span class="t"><b>Je suis suivi·e, mais ça va moins bien</b><span>J'ai déjà un psy, mais je n'ose pas le déranger, ou il/elle n'est pas joignable</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+  </ul>
+  <h3><span class="emo">👀</span>Si c'est pour quelqu'un</h3>
+  <ul class="tuiles petites">
+    <li style="--c:var(--citron)"><button class="tuile" data-go="doute" data-porte-set="ami"><span class="emo" aria-hidden="true">🤔</span><span class="t"><b>Pas sûr·e</b><span>Je ne sais pas ce qui se passe ni si c'est grave</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+  </ul>
+  <p class="note">Si quelqu'un risque d'être blessé maintenant : <button class="lien" data-go="danger">les numéros d'urgence</button>.</p>
+</section>
+
+<section class="screen" id="quoi-qui" style="--c:var(--lilas)">
+  <button class="retour" data-go="back">Retour</button>
+  <div class="hero"><span class="emo" aria-hidden="true">🤷</span><h2>C'est pour toi ou pour quelqu'un qui t'inquiète ?</h2>
+    <p class="intro">Tu n'as pas besoin d'en savoir plus pour commencer.</p></div>
+  <ul class="tuiles petites">
+    <li style="--c:var(--abricot)"><button class="tuile" data-go="sm-flou" data-porte-set="moi"><span class="emo" aria-hidden="true">🫶</span><span class="t"><b>C'est pour moi</b><span>Je ne sais pas comment l'expliquer</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+    <li style="--c:var(--citron)"><button class="tuile" data-go="doute" data-porte-set="ami"><span class="emo" aria-hidden="true">👀</span><span class="t"><b>C'est pour quelqu'un qui m'inquiète</b><span>Je ne sais pas ce qui se passe ni si c'est grave</span></span><span class="chev" aria-hidden="true">›</span></button></li>
+  </ul>
+  <h3><span class="emo">📞</span>Tu préfères parler à quelqu'un tout de suite ?</h3>
+  <div class="appels">
+    <a class="appel" href="tel:0800235236"><span class="ic">📞</span><span><b>Fil Santé Jeunes</b><small>0 800 235 236, anonyme, gratuit, 9h-23h</small></span></a>
+    <a class="appel web" href="https://www.filsantejeunes.com" target="_blank" rel="noopener"><span class="ic">💬</span><span><b>Tchat Fil Santé Jeunes</b><small>Par écrit, sur filsantejeunes.com — 9h-22h</small></span></a>
+  </div>
+  <p class="note">Si quelqu'un risque d'être blessé maintenant : <button class="lien" data-go="danger">les numéros d'urgence</button>.</p>
+</section>
+
+<!-- ===== MAQUETTE (prévisualisation uniquement, à ne pas publier) — « Suggérer une question ». Aucun envoi, aucun enregistrement : le bouton est inactif. L'activation fera l'objet d'une décision séparée. ===== -->
+<section class="screen" id="suggerer" style="--c:var(--sauge)">
+  <button class="retour" data-go="back">Retour</button>
+  <div class="hero"><span class="emo" aria-hidden="true">💡</span><h2>Suggérer une question</h2>
+    <p class="intro">Ta suggestion servira à préparer de nouvelles fiches. Tu ne recevras pas de réponse personnelle ici. Évite les noms et les coordonnées.</p></div>
+  <p class="maquette-bandeau">Maquette : rien n'est envoyé ni enregistré.</p>
+  <div class="appels">
+    <button class="appel rouge" data-go="danger" style="font:inherit;text-align:left;width:100%;cursor:pointer"><span class="ic">🚨</span><span><b>J'ai besoin d'aide maintenant</b><small>Les numéros d'urgence et d'écoute</small></span></button>
+  </div>
+  <div class="sugg">
+    <label for="sugg-q">Quelle question aimerais-tu trouver dans SIGNAUX ?</label>
+    <textarea id="sugg-q" maxlength="300" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea>
+    <button type="button" class="envoi" disabled aria-disabled="true">Envoyer (inactif dans la maquette)</button>
+  </div>
+</section>
+
+
 <section class="screen" id="apropos" style="--c:var(--abricot)">
   <button class="retour" data-go="back">Retour</button>
   <div class="hero"><span class="emo" aria-hidden="true">👩‍⚕️</span><h2>À propos de Cilli Flamand</h2>
@@ -3906,6 +4032,16 @@
     allerA(n);
   });
   retourFixe.addEventListener('click', () => show('back'));
+  // v18.2 — bas des fiches jeunes : accès au parcours d'orientation (et, en prévisualisation seulement, à la maquette « Suggérer une question »).
+  // Les choix faits dans ce parcours ne sont ni mesurés ni envoyés.
+  document.querySelectorAll('main > .screen').forEach(sec => {
+    const id = sec.id;
+    if (ACCUEILS.includes(id) || id === 'danger' || id === 'apropos' || id === 'suggerer' || id === 'outils' || /^(quoi|p-|ex-)/.test(id) || id === 'parent') return;
+    const p = document.createElement('p'); p.className = 'suite po po-jeune';
+    p.innerHTML = '<button class="lien" data-go="quoi">Et maintenant, qu\u2019est-ce que je peux faire ?</button><button class="lien" data-go="suggerer" data-maquette>Suggérer une question (maquette)</button>';
+    sec.appendChild(p);
+  });
+  document.querySelectorAll('[data-porte-set]').forEach(b => b.addEventListener('click', () => { document.body.dataset.porte = b.dataset.porteSet; }));
   document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => show(b.dataset.go, b.classList.contains('retour') || b.classList.contains('porte'), b)));
 
   // ---- Ressources facultatives (vidéo, audio, article) : rien n'est affiché tant qu'aucun contenu réel n'a été fourni et validé.
