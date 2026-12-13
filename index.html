@@ -3723,7 +3723,8 @@
     <p><strong>Éditrice</strong> : Cilli Flamand, psychologue clinicienne (RPPS : 10010043544), Hyères (Var). SIGNAUX est un prototype à visée de prévention, gratuit pour ses utilisateurs, présenté au colloque international « Villes et Santé mentale », Nice, novembre 2026.</p>
     <p><strong>Contact</strong> (questions sur le projet, partenariats) : <a href="mailto:cilliflamand4@gmail.com">cilliflamand4@gmail.com</a>. Cette adresse n'est pas un service d'écoute ni d'urgence : en cas de danger, appelez le 15, le 17 ou le 112.</p>
     <p><strong>Hébergement</strong> : GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
-    <p><strong>Données</strong> : aucun compte, aucun formulaire, aucun cookie, aucun outil de mesure d'audience. Rien de ce qui est tapé dans la recherche n'est enregistré ni transmis : elle fonctionne dans le navigateur, sur les textes de cette page. Les messages « à copier » sont copiés sur votre appareil et envoyés par vous, jamais depuis cette page. L'hébergeur peut conserver des journaux techniques de connexion (adresse IP, pages chargées), comme pour tout site web, et les polices d'écriture sont chargées depuis Google Fonts.</p>
+    <p><strong>Données</strong> — Tu peux utiliser SIGNAUX sans compte. La recherche fonctionne sur ton appareil. Les mots que tu tapes ne sont ni enregistrés par SIGNAUX ni envoyés au compteur. Les messages à copier restent sur ton appareil jusqu’à ce que tu choisisses de les partager.</p>
+    <p><strong>Fréquentation</strong> — À l’ouverture de l’accueil, SIGNAUX envoie à Plausible une indication de visite et, si le lien le précise, sa provenance générale (Instagram, TikTok ou QR). Aucune fiche consultée, aucun message et aucun clic vers une aide ne lui sont transmis. Ce compteur n’utilise pas de cookie. Plausible utilise l’adresse IP et les informations du navigateur pour estimer le nombre de visiteurs par jour, le type d’appareil et la localisation approximative (jusqu’à la ville), sans conserver l’adresse IP brute. Les statistiques sont privées. Le compteur reste désactivé si ton navigateur envoie le signal Global Privacy Control ou Do Not Track. <a href="https://plausible.io/data-policy" rel="noreferrer noopener" target="_blank">En savoir plus sur Plausible (en anglais)</a>.</p>
     <p><strong>Nature du service</strong> : cette page n'est pas un service d'urgence ni un service de soins, et ne remplace pas une évaluation par un professionnel. Les coordonnées des services cités sont vérifiées à la date de mise en ligne ; en cas de doute, consulter directement le service.</p>
     <p><strong>Propriété</strong> : textes, parcours et design © 2026 Cilli Flamand. Les numéros et services cités appartiennent à leurs organismes respectifs.</p>
   </details>
@@ -4194,6 +4195,32 @@
       }
     });
   });
+</script>
+<script>
+/* SIGNAUX — une seule ouverture par chargement, sans abonnement à la navigation. */
+(() => {
+  const domain = 'signaux.cilliflamand.fr';
+  if (location.origin !== 'https://' + domain || !['/', '/index.html'].includes(location.pathname)) return;
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === '1' || window.__signauxAccueilCompte) return;
+  const ouverture = () => {
+    if (document.visibilityState !== 'visible' || document.prerendering || window.__signauxAccueilCompte) return;
+    document.removeEventListener('visibilitychange', ouverture);
+    document.removeEventListener('prerenderingchange', ouverture);
+    if (!document.querySelector('#accueil.on')) return;
+    window.__signauxAccueilCompte = true;
+    const origine = new URLSearchParams(location.search).get('utm_source');
+    const source = ['instagram','tiktok','qr'].includes(origine) ? '?utm_source=' + origine : '';
+    const data = {name:'pageview', domain, url:'https://' + domain + '/' + source};
+    fetch('https://plausible.io/api/event', {
+      method:'POST', mode:'no-cors', credentials:'omit', referrerPolicy:'no-referrer',
+      redirect:'follow', headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify(data)
+    }).catch(() => {});
+  };
+  document.addEventListener('visibilitychange', ouverture);
+  document.addEventListener('prerenderingchange', ouverture);
+  ouverture();
+})();
 </script>
 </body>
 </html>
