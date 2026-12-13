@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://plausible.io; base-uri 'none'; form-action 'none'">
+<title>SIGNAUX · Vérification du compteur</title>
+<style>body{margin:0 auto;background:#15183a;color:#fff;padding:7vh 6vw;max-width:35rem;font:1.13rem/1.55 system-ui}small{color:#8cf0cd;font-weight:bold}h1{font-size:2rem;line-height:1.1}button{background:#80edd6;color:#111536;border:none;font:inherit;font-weight:bold;padding:1rem 1.25rem;border-radius:1rem}button:disabled{opacity:.55}a{color:#fff}</style></head>
+<body><small>SIGNAUX · TEST TECHNIQUE</small>
+<h1>Vérifier une ouverture</h1>
+<p>Page temporaire réservée au test du compteur. Rien n’est envoyé à Plausible tant que vous n’appuyez pas sur le bouton.</p>
+<p>Un clic déclare une ouverture de l’accueil. Plausible reçoit l’adresse IP et les informations techniques du navigateur. Aucun texte, choix de parcours ou lien d’aide n’est transmis.</p>
+<button type="button" id="essai">Envoyer une ouverture de test</button>
+<p id="statut" role="status"></p><p><a href="/">Aller sur SIGNAUX</a></p>
+<script>
+const bouton = document.getElementById('essai');
+const statut = document.getElementById('statut');
+bouton.addEventListener('click', () => {
+    bouton.disabled=true;
+    const domain='signaux.cilliflamand.fr';
+    const source='';
+    if(location.origin!=='https://'+domain||navigator.globalPrivacyControl||navigator.doNotTrack==='1'){
+      statut.textContent='Mesure inactive sur ce navigateur.'; return;
+    }
+    statut.textContent='Envoi en cours…';
+    const data = {name:'pageview', domain, url:'https://' + domain + '/' + source};
+    fetch('https://plausible.io/api/event', {
+      method:'POST', mode:'no-cors', credentials:'omit', referrerPolicy:'no-referrer',
+      redirect:'follow', headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify(data)
+    }).then(()=>{statut.textContent='Envoi terminé. Vérifier la réception dans le tableau de bord.'})
+      .catch(()=>{statut.textContent='L’envoi a échoué. Le site reste accessible.'});
+},{once:true});
+</script></body></html>
